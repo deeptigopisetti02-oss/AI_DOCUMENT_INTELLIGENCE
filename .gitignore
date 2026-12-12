@@ -1,0 +1,33 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+venv/
+node_modules/
+__pycache__/
+*.pyc
+# Node
+node_modules/
+dist/
+
+# Local databases and user data
+*.db
+*.sqlite3
+uploads/
+instance/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
